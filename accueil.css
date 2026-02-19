@@ -1,0 +1,23 @@
+h1{
+    color: black;
+    text-align: center;
+}
+body{
+    background-color:aqua;
+    background-position: 0%;
+
+    
+    
+}
+h2
+{
+width: 350px; 
+border: 1px solid black; 
+text-align: justify; 
+padding: 12px; 
+margin: 50px; 
+}
+p{
+    position:center;
+}
+

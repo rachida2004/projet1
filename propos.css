@@ -1,0 +1,15 @@
+p,h4{
+    text-align: center;
+    text-decoration: none;
+
+}
+body{
+    background-attachment: fixed;
+    background-color: aqua;
+    background-repeat: no-repeat;
+    background-size: auto;
+    color: black;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    
+}

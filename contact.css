@@ -1,0 +1,167 @@
+/*form{
+    max-width: 500px;
+    margin: 100px;
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,00.2s);
+    margin-top: 25px;
+    
+
+}
+label{
+    display: block;
+    font-weight: bold;
+    color:#333;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+
+textarea{
+width: 100%;
+padding:10px;
+border:1px solid #ccc;
+border-radius: 6px;
+font-size: 14px;
+box-sizing:border-box;
+}
+textarea{
+    resize: none;
+    height:100px;
+}
+@media(max-width:600px){
+    form{
+        margin: 80px 15px;
+        padding:2Opx;
+    }
+
+}
+p{
+   text-align: center; 
+   margin: 20px 20px 20px 20px;
+   text-transform: capitalize;
+   color:#222;
+}
+body{
+    background-color:aqua;
+    background-repeat: no-repeat;
+    color:black;
+    padding: 50px;
+    font-family: Arial, sans-serif;
+
+   align-items: center;
+}
+button{
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding:12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor:pointer;
+    transition:background-color 0.3s,transform 0.2s;
+}
+button:hover{
+background-color: #0056b3;
+transform:scale(1.05);
+}
+button:active{
+    transform:scale(0.98);
+}
+footer{
+    text-align: left;
+    padding-left: 20px;
+}
+
+*/
+/* ======== GLOBAL ======== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: aqua; /* Couleur de fond demandée */
+    margin: 0;
+    padding: 0;
+}
+
+/* ======== TITRE CONTACT ======== */
+p:first-of-type {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #004c4c;
+    margin-top: 40px;
+}
+
+/* ======== FORMULAIRE ======== */
+form {
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+form p {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.2s ease-in-out;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #008b8b;
+    box-shadow: 0 0 5px rgba(0, 139, 139, 0.5);
+}
+
+/* ======== BOUTON ======== */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #008b8b;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #006f6f;
+}
+
+/* ======== MESSAGE ======== */
+#message {
+    max-width: 500px;
+    margin: 15px auto;
+    padding: 12px;
+    background: white;
+    border-left: 4px solid green;
+    border-radius: 6px;
+    display: none;
+    font-size: 16px;
+}
